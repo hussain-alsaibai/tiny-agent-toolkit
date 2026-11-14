@@ -30,7 +30,8 @@ primitives however you like.
 ## Installation
 
 ```bash
-pip install tiny-agent-toolkit
+# From GitHub (recommended -- not yet on PyPI)
+pip install git+https://github.com/hussain-alsaibai/tiny-agent-toolkit.git
 ```
 
 Or copy any individual file from `tiny_agent_toolkit/` into your project —
